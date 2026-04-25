@@ -1,0 +1,14 @@
+{
+  "display_name": "Black Cat Companion",
+  "loading_order": 1,
+  "requires": [],
+  "optional": [],
+  "dependencies": [],
+  "js": "index.js",
+  "css": "style.css",
+  "author": "OpenAI / yaoyao",
+  "version": "0.1.0",
+  "homePage": "https://github.com/yourname/st-black-cat-companion",
+  "auto_update": true,
+  "minimum_client_version": "1.12.0"
+}
